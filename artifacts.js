@@ -36,6 +36,24 @@ window.ARTIFACTS = [
     linkLabel: "View the reference sheet →",
   },
   {
+    group: "AIML 501",
+    title: "A Neural Network Is a Help Desk (Workshop 2.4)",
+    description:
+      "A fourteen-slide visual presentation that explains the six core components of a neural network (layers, neurons, weights, activation functions, loss functions, and optimization algorithms) through one running example: a help desk scoring how urgent a ticket is. It includes an architecture diagram tracing data from input to output, a worked weighted-sum calculation, and screenshots from my own TensorFlow Playground runs, three that failed and one that worked.",
+    contribution:
+      "Institutional fluency put to work as a teaching tool. Mapping each component onto a help desk role turns unfamiliar vocabulary into a system the audience already runs every day, and it is the same translation work that deploying AI for non-technical end-users requires.",
+    audience:
+      "IT staff, faculty, and institutional decision-makers who hear these terms in vendor pitches and want to know what they refer to, and students meeting neural networks for the first time.",
+    value:
+      "A plain-language model of how a neural network makes a prediction and improves on it: the structure predicts, the loss function grades, and the optimizer fixes the weights. The Playground runs show what each part contributes by showing what goes wrong without it, which is useful background for asking better questions about how a model was trained.",
+    image: "neuralnetworkhelpdesk.png",
+    imageWidth: 1280,
+    imageHeight: 720,
+    imageAlt: "Title slide of the presentation 'A Neural Network Is a Help Desk: Six components of a neural network, explained through a ticket queue,' with a diagram of a small neural network: three input nodes, two hidden layers of four nodes, and two output nodes.",
+    link: "neuralnetworkhelpdesk.pdf",
+    linkLabel: "View the presentation \u2192",
+  },
+  {
     group: "Past Classes",
     title: "AI/ML History Timeline (Workshop 1.5.1)",
     description:
