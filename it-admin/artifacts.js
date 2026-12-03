@@ -78,4 +78,15 @@ window.ARTIFACTS = [
     link: "aileadershipframework.pdf",
     linkLabel: "Read the framework, v2 →",
   },
+  {
+    title: "Account Removal on Jamf-Managed Macs",
+    description:
+      "A procedure for removing user accounts from Jamf-managed Macs, for example when a machine changes hands, without losing the ability to unlock or manage it. On an encrypted Mac, the account being removed is often the one holding the keys.",
+    problem:
+      "On a FileVault-encrypted Mac, accounts carry a Secure Token that lets them unlock the disk and grant that right to others. Remove the wrong account, or remove it the wrong way, and the Mac can be left with no one able to unlock it or enable new users. The fix is often a full erase.",
+    approach:
+      "Check before removing: which accounts hold a Secure Token, which can unlock FileVault, and whether the Mac's bootstrap token is escrowed to Jamf. Make sure a managed administrator account keeps a token, remove the account with macOS's own tools so its disk-unlock entry goes with it, then confirm the Mac still unlocks and still reports to Jamf.",
+    tools:
+      "macOS, Jamf Pro, FileVault, Secure Token, bootstrap token, macOS command-line tools.",
+  },
 ];
