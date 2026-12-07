@@ -43,23 +43,6 @@ window.ARTIFACTS = [
     linkLabel: "View the source on GitHub →",
   },
   {
-    title: "AI Help Desk Triage Assistant",
-    description:
-      "A working prototype of an AI assistant that takes first-line help desk questions for a university IT department. It answers from a redacted copy of the institution's knowledge base and asks a clarifying question before it assumes what the user needs.",
-    problem:
-      "Whether AI triage can take first-line questions off a small help desk's queue, and whether that can be done without handing live institutional data to a vendor.",
-    approach:
-      "Worked from observing real help desk requests through to a live prototype. The knowledge base was redacted and filled out with synthetic content instead of being connected to live data, which keeps the design FERPA-aware. It runs on a free-tier tool to show what is possible at no cost.",
-    tools:
-      "Chatbase, knowledge base curation and redaction, prompt design, design thinking, data governance.",
-    image: "Chatbasescreenshot.png",
-    imageWidth: 2061,
-    imageHeight: 947,
-    imageAlt: "Screenshot of the Huntington University help desk chatbot interface, showing a prompt asking 'How can I help you today?' with contact information for the IT help desk below.",
-    link: "https://www.chatbase.co/NP0utbglTnwGv86Cgn5q6/help",
-    linkLabel: "Open the live prototype →",
-  },
-  {
     title: "AI Leadership & Governance Framework",
     description:
       "A written framework for deciding whether an AI tool should be adopted at all, and on what terms. It starts from one principle, that AI is a contained tool and not a neutral one, and turns it into operating practices, measurable objectives, and a review schedule. The current version is a documented revision of the first.",

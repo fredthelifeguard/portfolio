@@ -73,24 +73,6 @@ window.ARTIFACTS = [
   },
   {
     group: "Past Classes",
-    title: "AI Help Desk Triage Assistant (Workshop 1.5.2)",
-    description:
-      "A complete design-thinking cycle applied to building an AI-powered help desk triage assistant for higher-education IT. Result is a working prototype in Chatbase, grounded in a redacted institutional knowledge base.",
-    contribution:
-      "Combines the elements of the value proposition: institutional fluency (a real Huntington University use case), FERPA-aware design (synthetic and redacted KB content rather than live institutional data), and end-user focus (the design pattern of asking before assuming).",
-    audience:
-      "IT leadership at small institutions evaluating whether AI triage can reduce first-line ticket volume, and hiring committees looking for evidence of design thinking applied to actual AI deployment rather than theoretical exercises.",
-    value:
-      "A working prototype demonstrating that thoughtful AI deployment for institutional support is achievable on free-tier tools with appropriate attention to data governance. The artifact shows the full process from observation through implementation, not just a finished product.",
-    image: "Chatbasescreenshot.png",
-    imageWidth: 2061,
-    imageHeight: 947,
-    imageAlt: "Screenshot of the Huntington University help desk chatbot interface, showing a prompt asking 'How can I help you today?' with contact information for the IT help desk below.",
-    link: "https://www.chatbase.co/NP0utbglTnwGv86Cgn5q6/help",
-    linkLabel: "Open the live prototype \u2192",
-  },
-  {
-    group: "Past Classes",
     title: "Machine Learning vs Deep Learning (Workshop 2.5)",
     description:
       "An informative, brief paper using real-world use cases to describe the differences between machine learning and deep learning.",
