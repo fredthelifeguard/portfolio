@@ -12,6 +12,7 @@ contributes, who it is for, and why it is useful.
 |---|---|
 | Machine Learning Algorithm Types | One-page reference sheet (PDF) |
 | A Neural Network Is a Help Desk | Fourteen-slide presentation (PDF) |
+| Before the First Answer | One-page infographic on training a large language model (PDF) |
 | Machine Learning vs. Deep Learning | Short paper and infographic (PDF) |
 | AI Leadership & Governance Framework | Written framework, version 2 (PDF) |
 | AI/ML History Timeline | Interactive timeline |

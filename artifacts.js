@@ -54,6 +54,24 @@ window.ARTIFACTS = [
     linkLabel: "View the presentation \u2192",
   },
   {
+    group: "AIML 501",
+    title: "Before the First Answer: What It Takes to Train a Large Language Model (Workshop 3.4)",
+    description:
+      "A one-page infographic that follows a large language model through the seven steps between a pile of text and a working chatbot: collecting the data, cleaning it, designing the network, pretraining, fine-tuning, safety testing, and deployment. Each step is drawn as a block sized by how much it consumes and tagged with what it spends: data, compute, energy, time, and people. The figures come from Meta, OpenAI, and outside researchers, and every estimate is marked as one.",
+    contribution:
+      "The humanities question put to a technical subject: what does this tool cost, and who pays for it? No technology is neutral, and most of this one's costs are spent before a user sees anything. The graphic counts people alongside chips and electricity, including the workers paid as little as $1.32 an hour to label harmful text, because people are the cost most accounts leave out.",
+    audience:
+      "Faculty, staff, and institutional decision-makers who use a chatbot every day and have never seen what stands behind one, and anyone weighing a vendor's claims about cost, energy use, or training data.",
+    value:
+      "A plain-language account of where the money, electricity, and labor in a large language model go. Pretraining is the largest step, chips cost more than staff and far more than electricity, practice runs cost more than the final training run, and the bill keeps growing after launch. Useful background for conversations about the environmental and labor footprint of AI, where the numbers are often missing.",
+    image: "beforethefirstanswer.png",
+    imageWidth: 1000,
+    imageHeight: 1500,
+    imageAlt: "Infographic titled 'Most of the cost is spent before the first answer.' Seven numbered blocks run down the page, one for each step in making a large language model: collect the data, clean and prepare, design the network, pretrain, fine-tune and align, test for safety, and deploy. The pretrain block is the tallest and darkest. It holds three large figures (39.3 million chip-hours, more than 16,000 AI chips, and 11,390 tons of CO2) and two bar charts of where the cost goes. The last block shows a chat window in which a user asks what to name a dog.",
+    link: "beforethefirstanswer.pdf",
+    linkLabel: "View the infographic \u2192",
+  },
+  {
     group: "Past Classes",
     title: "AI/ML History Timeline (Workshop 1.5.1)",
     description:
