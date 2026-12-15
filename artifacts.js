@@ -72,6 +72,24 @@ window.ARTIFACTS = [
     linkLabel: "View the infographic \u2192",
   },
   {
+    group: "AIML 501",
+    title: "Lifting the Veil, Partway: Explainable AI (Workshop 4.4)",
+    description:
+      "A one-page infographic on explainable AI, the work of showing how a model reached an answer so people can check it, question it, and decide how far to trust it. It is laid out as a wedding invitation, because a wedding is a commitment made before everything is known. Five parts cover four reasons seeing inside a model is hard, the three parties who need an explanation (the builder, the user, and the person affected), and two ways to earn trust: checking from outside with validation and performance metrics, and looking inside with interpretability research from Anthropic, OpenAI, Google DeepMind, and Meta. One job-screening example runs through all three seats.",
+    contribution:
+      "The commitment to the people who depend on a system, applied to the question of trusting a model. What an explanation has to do depends on where someone sits. The engineer needs the cause, the organization needs proof the tool follows the rules it chose, and the applicant who was turned down needs a reason they can understand and contest. Those needs can clash, and the graphic keeps the third seat at the table.",
+    audience:
+      "Faculty, staff, and institutional decision-makers weighing whether to trust a model with decisions about people, skeptics included, and anyone who has been on the receiving end of an automated decision.",
+    value:
+      "A plain-language map of what can and cannot be known about why a model answered the way it did. Metrics show how often a model is wrong and interpretability shows part of why, and neither is enough alone. A model's own account of its reasoning is a claim to check, not a recording. Useful for asking a vendor what was validated, what can be explained, and who answers for the result.",
+    image: "liftingtheveil.png",
+    imageWidth: 1000,
+    imageHeight: 1365,
+    imageAlt: "Cover panel of the infographic, styled as a black wedding invitation with gold floral corners. It reads 'Explainable AI requests the honor of your presence at Lifting the veil, partway,' above a line drawing of an empty veil in fine white mesh with a gold beaded edge. Below it are the question 'Would you say I do before the veil came up?' and a short definition of explainable AI.",
+    link: "liftingtheveil.pdf",
+    linkLabel: "View the infographic \u2192",
+  },
+  {
     group: "Past Classes",
     title: "AI/ML History Timeline (Workshop 1.5.1)",
     description:
