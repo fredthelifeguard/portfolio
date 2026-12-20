@@ -90,6 +90,24 @@ window.ARTIFACTS = [
     linkLabel: "View the infographic \u2192",
   },
   {
+    group: "AIML 501",
+    title: "From Glass Box to Black Box: Choosing a Model You Can Explain (Workshop 5.4)",
+    description:
+      "A one-page decision matrix that compares seven widely used models on size, accuracy, speed, and whether they can tell you why: Random Forest and XGBoost for tabular data, MobileNetV2 and ResNet-50 for vision, DistilBERT and BERT-base for language, and a GPT-class model for generative AI. The rows run from the most transparent model to the most opaque and the shading darkens on the way down, so the layout makes the argument before any cell is read: as models grow, their reasons get harder to read. Three short rules above the table serve as the reading guide, and a final column names the job each model suits best.",
+    contribution:
+      "Engineering judgment about fit over power. The most capable model is not always the right one. Constraints vote first: if a model does not fit on the device, or the data cannot leave the building, it is out before accuracy is discussed. After that, risk sets the price of why. Nobody asks a photo sorter to explain itself, but the person whose loan was denied is owed a reason, and that decides which models are still on the table.",
+    audience:
+      "IT staff, faculty, and institutional decision-makers choosing a model or weighing a vendor's choice of one, and anyone who assumes the biggest model is the best one.",
+    value:
+      "A side-by-side reference for matching a model to a constraint and a level of risk. Small tree models still lead on spreadsheet data and can give a reason for each prediction. A shrunken language model keeps 97% of the original's ability while running 60% faster. A large generative model is the slowest and least explainable of the seven, and its own account of its reasoning is not evidence. Useful for asking what a task can tolerate in size, speed, and unexplained answers before asking which model scores highest.",
+    image: "glassboxtoblackbox.png",
+    imageWidth: 1000,
+    imageHeight: 1286,
+    imageAlt: "Infographic titled 'From Glass Box to Black Box.' Three numbered rules sit above a table: pick two, risk sets the price of why, and constraints vote first. The table has seven rows, one per model, running from Random Forest and XGBoost at the top through MobileNetV2, ResNet-50, DistilBERT, and BERT-base to a GPT-class model at the bottom. The row shading darkens from white to black on the way down. Columns give each model's size, accuracy, speed, explainability, and best use, with rows of dots rating speed and explainability. Labels mark the top of the table 'Glass box: logic you can read' and the bottom 'Black box: logic you can only probe.'",
+    link: "glassboxtoblackbox.pdf",
+    linkLabel: "View the decision matrix \u2192",
+  },
+  {
     group: "Past Classes",
     title: "AI/ML History Timeline (Workshop 1.5.1)",
     description:

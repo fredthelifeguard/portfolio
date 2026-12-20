@@ -14,6 +14,7 @@ contributes, who it is for, and why it is useful.
 | A Neural Network Is a Help Desk | Fourteen-slide presentation (PDF) |
 | Before the First Answer | One-page infographic on training a large language model (PDF) |
 | Lifting the Veil, Partway | One-page infographic on explainable AI (PDF) |
+| From Glass Box to Black Box | One-page decision matrix on model selection and explainability (PDF) |
 | Machine Learning vs. Deep Learning | Short paper and infographic (PDF) |
 | AI Leadership & Governance Framework | Written framework, version 2 (PDF) |
 | AI/ML History Timeline | Interactive timeline |
